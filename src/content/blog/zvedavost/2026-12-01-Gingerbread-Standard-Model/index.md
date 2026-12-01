@@ -14,6 +14,9 @@ This year we were tasked with baking something for our local village Christmas m
 
 I didn't spend long deliberating and decided we'd bake and decorate gingerbread cookies: decorating was, after all, the one art class I was ever even remotely good at. But a gingerbread cookie you don't learn anything from is just candy with no ambition.
 
+![Vendy fully focused, decorating a gingerbread cookie](./Vendy_pece_pernicky.jpg)
+*photo: Vendy fully focused, decorating a gingerbread cookie*
+
 <iframe src="https://www.youtube-nocookie.com/embed/MAp29K_BJOA" title="Decorating gingerbread cookies" loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;"></iframe>
 
 *video: decorating gingerbread cookies*

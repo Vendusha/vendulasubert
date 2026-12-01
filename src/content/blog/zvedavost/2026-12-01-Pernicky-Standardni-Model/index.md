@@ -14,6 +14,9 @@ Letos jsme dostali zadání něco upéct na místní vesnický jarmark.
 
 Dlouho jsem nad tím nespekulovala a rozhodla jsem se, že napečeme a nazdobíme perníčky: zdobení byla ostatně jediná výtvarka, kterou jsem kdy jakž takž uměla. Jenže perníček, ze kterého se nic nenaučíte, je jen cukroví bez ambicí.
 
+![Vendy v plném soustředění zdobí perníček](./Vendy_pece_pernicky.jpg)
+*foto: Vendy v plném soustředění zdobí perníček*
+
 <iframe src="https://www.youtube-nocookie.com/embed/MAp29K_BJOA" title="Zdobení perníčků" loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;"></iframe>
 
 *video: zdobení perníčků*
