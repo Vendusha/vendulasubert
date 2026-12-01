@@ -29,6 +29,9 @@ interface Props {
 	 * of its own — every page should produce a decent social-share card. */
 	image?: ImageMetadata;
 	ogType?: 'website' | 'article';
+	/** Subtle seasonal tint behind the whole page — opt-in per page (e.g. a
+	 * single festive blog post), never site-wide. */
+	festive?: boolean;
 }
 
 const {
@@ -45,6 +48,7 @@ const {
 	publishedTime,
 	image = defaultOgImage,
 	ogType = 'website',
+	festive = false,
 } = Astro.props;
 const pageTitle = section === 'home' ? siteName : `${seoTitle ?? title} — ${siteName}`;
 
@@ -137,7 +141,7 @@ const jsonLdText = JSON.stringify(allJsonLd).replace(/</g, '\\u003c');
 			)
 		}
 	</head>
-	<body>
+	<body class:list={{ festive }}>
 		<Header lang={lang} section={section} hasTranslation={hasTranslation} toggleHref={toggleHref} />
 		<main class="container">
 			<slot />
@@ -145,3 +149,21 @@ const jsonLdText = JSON.stringify(allJsonLd).replace(/</g, '\\u003c');
 		<Footer lang={lang} />
 	</body>
 </html>
+
+<style>
+	/*
+	A quiet seasonal tint for the whole page background — opt-in per page
+	(see `festive` prop above), not a site-wide theme switch. Kept to a
+	soft vignette rather than anything busier (patterns, icons, snow),
+	so it still reads as "this site, in December" rather than a
+	different site. Body is Layout's own markup (not slotted content),
+	so this scoped style reaches it without needing is:global.
+	*/
+	body.festive {
+		background:
+			radial-gradient(circle at 12% -4%, rgba(201, 162, 39, 0.12), transparent 42%),
+			radial-gradient(circle at 92% 108%, rgba(47, 94, 68, 0.14), transparent 46%),
+			var(--paper);
+		background-attachment: fixed;
+	}
+</style>

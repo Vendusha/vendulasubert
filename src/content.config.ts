@@ -49,6 +49,10 @@ const blog = defineCollection({
 			// false to turn that off for every photo in this post — e.g. a
 			// photo-heavy trip report where the rotation reads as too busy.
 			photoTilt: z.boolean().default(true),
+			// Opt-in subtle seasonal tint behind the whole page (see Layout's
+			// `festive` prop) — for a one-off post like a Christmas story, not
+			// meant to be left on by default or used site-wide.
+			festive: z.boolean().default(false),
 			draft: z.boolean().default(false),
 		}),
 });
