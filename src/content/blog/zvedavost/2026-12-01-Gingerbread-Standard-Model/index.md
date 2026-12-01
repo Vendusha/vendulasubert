@@ -14,6 +14,10 @@ This year we were tasked with baking something for our local village Christmas m
 
 I didn't spend long deliberating and decided we'd bake and decorate gingerbread cookies: decorating was, after all, the one art class I was ever even remotely good at. But a gingerbread cookie you don't learn anything from is just candy with no ambition.
 
+<iframe src="https://www.youtube-nocookie.com/embed/MAp29K_BJOA" title="Decorating gingerbread cookies" loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;"></iframe>
+
+*video: decorating gingerbread cookies*
+
 In my last post about CERN ([here](https://vendulasubert.cz/en/zvedavost/2026-11-03-what-it-means-to-work-at-cern/)), I wrote that physicists care about the smallest Lego bricks the whole universe is built from. With my market gingerbread, I wanted to refresh my own memory, and teach you, what all those Lego bricks are actually called. Physicists call the whole set the Standard Model, and it fits on one baking tray. (Well, okay, two if you count the antiparticles.)
 
 ## How to read a gingerbread cookie

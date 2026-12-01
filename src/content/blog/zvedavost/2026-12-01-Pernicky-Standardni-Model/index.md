@@ -14,6 +14,10 @@ Letos jsme dostali zadání něco upéct na místní vesnický jarmark.
 
 Dlouho jsem nad tím nespekulovala a rozhodla jsem se, že napečeme a nazdobíme perníčky: zdobení byla ostatně jediná výtvarka, kterou jsem kdy jakž takž uměla. Jenže perníček, ze kterého se nic nenaučíte, je jen cukroví bez ambicí.
 
+<iframe src="https://www.youtube-nocookie.com/embed/MAp29K_BJOA" title="Zdobení perníčků" loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;"></iframe>
+
+*video: zdobení perníčků*
+
 Ve svém posledním příspěvku o CERNu ([zde](https://vendulasubert.cz/cs/zvedavost/2026-11-03-co-je-cern/)) jsem psala, že nás fyziky zajímají ty nejmenší kostičky lega, ze kterých se skládá celý vesmír. Na mých jarmarkových perníčcích si já zkusím osvěžit: a vy se naučit, jak se všechny tyto legové kostičky jmenují. Fyzici jim říkají standardní model a vejdou se na jeden plech. (No dobře, pokud počítáte i antičástice, tak na dva.)
 
 ## Jak číst perníček
